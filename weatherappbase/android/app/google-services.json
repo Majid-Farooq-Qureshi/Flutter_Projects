@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914553145741",
+    "project_id": "weatherappbase-6419a",
+    "storage_bucket": "weatherappbase-6419a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914553145741:android:c031b50667f4266027d5c4",
+        "android_client_info": {
+          "package_name": "com.example.weatherappbase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvErY4j5Z0NvW4A1e1keV6glWRJi_J-BQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

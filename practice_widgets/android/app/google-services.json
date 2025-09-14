@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "768427515580",
+    "project_id": "days-73e4d",
+    "storage_bucket": "days-73e4d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768427515580:android:33a16df69eb9b9246cfab9",
+        "android_client_info": {
+          "package_name": "com.example.practice_widgets"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAn50Tje0VKYo55upIYlvPCbDbFiyClTO4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
